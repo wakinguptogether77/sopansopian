@@ -1,0 +1,31 @@
+{
+  "name": "sova-prime-bot",
+  "version": "1.0.0",
+  "description": "Automates Sova Prime daily check-in with fresh EVM wallets and referral tracking.",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "node bot.js",
+    "test": "echo \"Sova bot ready\""
+  },
+  "keywords": [
+    "sova",
+    "prime",
+    "bot",
+    "automation",
+    "check-in",
+    "referral"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "ethers": "^5.7.2",
+    "fs-extra": "^11.1.1",
+    "proxy-agent": "^6.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
